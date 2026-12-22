@@ -1,1 +1,1 @@
-NIIMBUS CLASS
+Nimbus-compute

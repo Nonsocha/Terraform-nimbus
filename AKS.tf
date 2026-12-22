@@ -19,7 +19,7 @@ resource "azurerm_kubernetes_cluster" "aks1" {
   }
 
   tags = {
-    Environment = "Production"
+    Environment = var.environment
   }
 }
 

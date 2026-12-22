@@ -1,0 +1,6 @@
+aks_vm_size = "Standard_D2s_v4"
+ storage_account_name = "nimbusstorage123"
+ container_name = "tfstate"
+ container_registry = "nimbusregistry123"
+kubernetes_cluster_name = "nimbus-aks"
+ key_vault_name = "nimbus-key-vault"
